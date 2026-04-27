@@ -1,0 +1,1243 @@
+{
+  "_comment" : "Created with OWL2VOWL (version 0.3.5), http://vowl.visualdataweb.org",
+  "header" : {
+    "languages" : [ "en", "undefined" ],
+    "baseIris" : [ "http://www.w3.org/1999/02/22-rdf-syntax-ns", "http://www.semanticweb.org/marc/ontologies/2026/3/PAC2", "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9", "http://www.w3.org/2002/07/owl", "http://www.w3.org/2000/01/rdf-schema", "http://www.w3.org/2001/XMLSchema" ],
+    "iri" : "http://www.semanticweb.org/marc/ontologies/2026/3/PAC2"
+  },
+  "namespace" : [ ],
+  "class" : [ {
+    "id" : "5",
+    "type" : "owl:Class"
+  }, {
+    "id" : "13",
+    "type" : "owl:Class"
+  }, {
+    "id" : "16",
+    "type" : "owl:Class"
+  }, {
+    "id" : "17",
+    "type" : "rdfs:Literal"
+  }, {
+    "id" : "18",
+    "type" : "rdfs:Literal"
+  }, {
+    "id" : "19",
+    "type" : "owl:Class"
+  }, {
+    "id" : "23",
+    "type" : "owl:Class"
+  }, {
+    "id" : "1",
+    "type" : "owl:Class"
+  }, {
+    "id" : "25",
+    "type" : "rdfs:Literal"
+  }, {
+    "id" : "26",
+    "type" : "rdfs:Literal"
+  }, {
+    "id" : "27",
+    "type" : "rdfs:Literal"
+  }, {
+    "id" : "28",
+    "type" : "rdfs:Literal"
+  }, {
+    "id" : "30",
+    "type" : "owl:Class"
+  }, {
+    "id" : "21",
+    "type" : "owl:Class"
+  }, {
+    "id" : "2",
+    "type" : "owl:Class"
+  }, {
+    "id" : "37",
+    "type" : "rdfs:Literal"
+  }, {
+    "id" : "38",
+    "type" : "owl:Class"
+  }, {
+    "id" : "9",
+    "type" : "owl:Thing"
+  }, {
+    "id" : "34",
+    "type" : "owl:Class"
+  }, {
+    "id" : "10",
+    "type" : "rdfs:Literal"
+  }, {
+    "id" : "20",
+    "type" : "owl:Class"
+  }, {
+    "id" : "39",
+    "type" : "owl:Class"
+  }, {
+    "id" : "15",
+    "type" : "owl:Class"
+  }, {
+    "id" : "49",
+    "type" : "owl:Class"
+  }, {
+    "id" : "55",
+    "type" : "owl:Class"
+  }, {
+    "id" : "60",
+    "type" : "owl:Class"
+  }, {
+    "id" : "62",
+    "type" : "owl:Class"
+  }, {
+    "id" : "7",
+    "type" : "owl:Class"
+  }, {
+    "id" : "65",
+    "type" : "owl:Class"
+  }, {
+    "id" : "71",
+    "type" : "owl:Class"
+  }, {
+    "id" : "12",
+    "type" : "owl:Class"
+  }, {
+    "id" : "35",
+    "type" : "owl:Class"
+  }, {
+    "id" : "33",
+    "type" : "owl:Class"
+  }, {
+    "id" : "4",
+    "type" : "owl:Class"
+  }, {
+    "id" : "81",
+    "type" : "owl:Class"
+  }, {
+    "id" : "36",
+    "type" : "owl:Class"
+  } ],
+  "classAttribute" : [ {
+    "iri" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#CibersecurityRisk",
+    "baseIri" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "CibersecurityRisk",
+      "en" : "Cybersecurity Risk"
+    },
+    "comment" : {
+      "en" : "A risk related to the unauthorized access, modification, or disruption of software and IT components within a medical device."
+    },
+    "attributes" : [ "external" ],
+    "id" : "5",
+    "superClasses" : [ "4" ]
+  }, {
+    "iri" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#DiagnosticRisk",
+    "baseIri" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "DiagnosticRisk",
+      "en" : "Diagnostic Risk"
+    },
+    "comment" : {
+      "en" : "The risk associated with an incorrect, delayed, or missed diagnosis resulting from a failure or malfunction of an in vitro diagnostic device."
+    },
+    "attributes" : [ "external" ],
+    "id" : "13",
+    "superClasses" : [ "4" ]
+  }, {
+    "iri" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#InfectionRisk",
+    "baseIri" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "InfectionRisk",
+      "en" : "Infection Risk"
+    },
+    "comment" : {
+      "en" : "The risk of transmission of infectious agents to a patient, user, or third party associated with the use of the device."
+    },
+    "attributes" : [ "external" ],
+    "id" : "16",
+    "superClasses" : [ "4" ]
+  }, {
+    "iri" : "http://www.w3.org/2000/01/rdf-schema#Literal",
+    "id" : "17",
+    "label" : {
+      "IRI-based" : "Literal",
+      "undefined" : "Literal"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2000/01/rdf-schema#Literal",
+    "id" : "18",
+    "label" : {
+      "IRI-based" : "Literal",
+      "undefined" : "Literal"
+    }
+  }, {
+    "iri" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#RiskClass",
+    "baseIri" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "RiskClass",
+      "en" : "Risk Class"
+    },
+    "subClasses" : [ "20", "21" ],
+    "comment" : {
+      "en" : "The regulatory classification assigned to a medical device based on its intended purpose and inherent risks."
+    },
+    "attributes" : [ "external" ],
+    "id" : "19"
+  }, {
+    "iri" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#MalfunctionRisk",
+    "baseIri" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "MalfunctionRisk",
+      "en" : "Malfunction Risk"
+    },
+    "comment" : {
+      "en" : "The probability of a failure of a device to perform in accordance with its intended purpose when used in accordance with the manufacturer's instructions.en"
+    },
+    "attributes" : [ "external" ],
+    "id" : "23",
+    "superClasses" : [ "4" ]
+  }, {
+    "iri" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#ActiveDevice",
+    "baseIri" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "ActiveDevice",
+      "en" : "Active Device"
+    },
+    "comment" : {
+      "en" : "A medical device whose operation depends on a source of energy other than that generated by the human body for that purpose."
+    },
+    "attributes" : [ "external" ],
+    "id" : "1",
+    "superClasses" : [ "2" ]
+  }, {
+    "iri" : "http://www.w3.org/2000/01/rdf-schema#Literal",
+    "id" : "25",
+    "label" : {
+      "IRI-based" : "Literal",
+      "undefined" : "Literal"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2000/01/rdf-schema#Literal",
+    "id" : "26",
+    "label" : {
+      "IRI-based" : "Literal",
+      "undefined" : "Literal"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2000/01/rdf-schema#Literal",
+    "id" : "27",
+    "label" : {
+      "IRI-based" : "Literal",
+      "undefined" : "Literal"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2000/01/rdf-schema#Literal",
+    "id" : "28",
+    "label" : {
+      "IRI-based" : "Literal",
+      "undefined" : "Literal"
+    }
+  }, {
+    "iri" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#ActiveImplantableDevice",
+    "baseIri" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "ActiveImplantableDevice",
+      "en" : "Active Implantable Device"
+    },
+    "individuals" : [ {
+      "iri" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#DEV-001",
+      "baseIri" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9",
+      "labels" : {
+        "IRI-based" : "DEV-001"
+      }
+    } ],
+    "comment" : {
+      "en" : "An active medical device which is intended to be totally or partially introduced, surgically or medically, into the human body and is intended to remain after the procedure."
+    },
+    "attributes" : [ "external" ],
+    "id" : "30",
+    "superClasses" : [ "12" ]
+  }, {
+    "iri" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#IVDRClass",
+    "baseIri" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "IVDRClass",
+      "en" : "IVDR Class"
+    },
+    "individuals" : [ {
+      "iri" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#ClassA",
+      "baseIri" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9",
+      "labels" : {
+        "IRI-based" : "ClassA"
+      }
+    }, {
+      "iri" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#ClassB",
+      "baseIri" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9",
+      "labels" : {
+        "IRI-based" : "ClassB"
+      }
+    }, {
+      "iri" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#ClassC",
+      "baseIri" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9",
+      "labels" : {
+        "IRI-based" : "ClassC"
+      }
+    }, {
+      "iri" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#ClassD",
+      "baseIri" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9",
+      "labels" : {
+        "IRI-based" : "ClassD"
+      }
+    } ],
+    "comment" : {
+      "en" : "The risk-based classification framework for in vitro diagnostic devices according to the IVDR regulation (Classes A, B, C, D)."
+    },
+    "attributes" : [ "external" ],
+    "id" : "21",
+    "superClasses" : [ "19" ]
+  }, {
+    "iri" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#Device",
+    "baseIri" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9",
+    "instances" : 0,
+    "annotations" : {
+      "seeAlso" : [ {
+        "identifier" : "seeAlso",
+        "language" : "undefined",
+        "value" : "http://dbpedia.org/resource/Medical_device",
+        "type" : "label"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "Device",
+      "en" : "Device"
+    },
+    "subClasses" : [ "15", "12", "1", "35", "36" ],
+    "comment" : {
+      "en" : "Any article intended by the manufacturer to be used for human beings for a medical purpose."
+    },
+    "attributes" : [ "external" ],
+    "id" : "2"
+  }, {
+    "iri" : "http://www.w3.org/2000/01/rdf-schema#Literal",
+    "id" : "37",
+    "label" : {
+      "IRI-based" : "Literal",
+      "undefined" : "Literal"
+    }
+  }, {
+    "iri" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#Recall",
+    "baseIri" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "Recall",
+      "en" : "Recall"
+    },
+    "comment" : {
+      "en" : "Any measure aimed at achieving the return of a medical device that has already been made available to the end user."
+    },
+    "attributes" : [ "external" ],
+    "id" : "38",
+    "superClasses" : [ "33" ]
+  }, {
+    "iri" : "http://www.w3.org/2002/07/owl#Thing",
+    "baseIri" : "http://owl2vowl.de",
+    "id" : "9",
+    "label" : {
+      "undefined" : "Thing"
+    }
+  }, {
+    "iri" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#Manufacturer",
+    "baseIri" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "Manufacturer",
+      "en" : "Manufacturer"
+    },
+    "individuals" : [ {
+      "iri" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#MAN-001",
+      "baseIri" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9",
+      "annotations" : {
+        "seeAlso" : [ {
+          "identifier" : "seeAlso",
+          "language" : "undefined",
+          "value" : "http://dbpedia.org/resource/Medtronic",
+          "type" : "label"
+        } ]
+      },
+      "labels" : {
+        "IRI-based" : "MAN-001"
+      }
+    } ],
+    "comment" : {
+      "en" : "A natural or legal person with responsibility for the design, manufacture, packaging, and labelling of a device before it is placed on the market."
+    },
+    "attributes" : [ "external" ],
+    "id" : "34"
+  }, {
+    "iri" : "http://www.w3.org/2000/01/rdf-schema#Literal",
+    "id" : "10",
+    "label" : {
+      "IRI-based" : "Literal",
+      "undefined" : "Literal"
+    }
+  }, {
+    "iri" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#MDRClass",
+    "baseIri" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9",
+    "instances" : 0,
+    "annotations" : {
+      "seeAlso" : [ {
+        "identifier" : "seeAlso",
+        "language" : "undefined",
+        "value" : "http://dbpedia.org/resource/Medical_device_directive",
+        "type" : "label"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "MDRClass",
+      "en" : "MDR Class"
+    },
+    "individuals" : [ {
+      "iri" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#ClassIII",
+      "baseIri" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9",
+      "labels" : {
+        "IRI-based" : "ClassIII"
+      }
+    }, {
+      "iri" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#ClassIIb",
+      "baseIri" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9",
+      "labels" : {
+        "IRI-based" : "ClassIIb"
+      }
+    }, {
+      "iri" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#ClassIIa",
+      "baseIri" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9",
+      "labels" : {
+        "IRI-based" : "ClassIIa"
+      }
+    }, {
+      "iri" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#ClassI",
+      "baseIri" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9",
+      "labels" : {
+        "IRI-based" : "ClassI"
+      }
+    } ],
+    "comment" : {
+      "en" : "The risk-based classification framework for medical devices according to the MDR regulation (Classes I, IIa, IIb, III)."
+    },
+    "attributes" : [ "external" ],
+    "id" : "20",
+    "superClasses" : [ "19" ]
+  }, {
+    "iri" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#SeriousIncident",
+    "baseIri" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "SeriousIncident",
+      "en" : "Serious Incident"
+    },
+    "individuals" : [ {
+      "iri" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#INC-001",
+      "baseIri" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9",
+      "labels" : {
+        "IRI-based" : "INC-001"
+      }
+    } ],
+    "comment" : {
+      "en" : "An incident that directly or indirectly led, might have led, or might lead to the death of a patient or user, or to a temporary or permanent serious deterioration of their state of health."
+    },
+    "attributes" : [ "external" ],
+    "id" : "39",
+    "superClasses" : [ "7" ]
+  }, {
+    "iri" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#InVitroDiagnosticDevice",
+    "baseIri" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "InVitroDiagnosticDevice",
+      "en" : "In Vitro Diagnostic Device"
+    },
+    "comment" : {
+      "en" : "A device intended by the manufacturer for the examination of specimens derived from the human body, solely or principally to provide information."
+    },
+    "attributes" : [ "external" ],
+    "id" : "15",
+    "superClasses" : [ "2" ]
+  }, {
+    "iri" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#NearMissIncident",
+    "baseIri" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "NearMissIncident",
+      "en" : "Near Miss Incident"
+    },
+    "comment" : {
+      "en" : "An event that could have led to adverse consequences but did not, either by chance or through timely intervention."
+    },
+    "attributes" : [ "external" ],
+    "id" : "49",
+    "superClasses" : [ "7" ]
+  }, {
+    "iri" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#ContaminationRisk",
+    "baseIri" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "ContaminationRisk",
+      "en" : "Contamination Risk"
+    },
+    "comment" : {
+      "en" : "The risk of unintended presence of harmful substances, pathogens, or impurities in or on the medical device."
+    },
+    "attributes" : [ "external" ],
+    "id" : "55",
+    "superClasses" : [ "4" ]
+  }, {
+    "iri" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#MaterialRisk",
+    "baseIri" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "MaterialRisk",
+      "en" : "Material Risk"
+    },
+    "comment" : {
+      "en" : "A risk associated with the physical, chemical, or biological properties of the materials used in the construction of the medical device."
+    },
+    "attributes" : [ "external" ],
+    "id" : "60",
+    "superClasses" : [ "4" ]
+  }, {
+    "iri" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#InjuryRisk",
+    "baseIri" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "InjuryRisk",
+      "en" : "Injury Risk"
+    },
+    "individuals" : [ {
+      "iri" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#RSK-003",
+      "baseIri" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9",
+      "labels" : {
+        "IRI-based" : "RSK-003"
+      }
+    } ],
+    "comment" : {
+      "en" : "The potential of the device to cause physical trauma or tissue damage to the patient or user."
+    },
+    "attributes" : [ "external" ],
+    "id" : "62",
+    "superClasses" : [ "4" ]
+  }, {
+    "iri" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#Incident",
+    "baseIri" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "Incident",
+      "en" : "Incident"
+    },
+    "subClasses" : [ "49", "39" ],
+    "comment" : {
+      "en" : "Any malfunction or deterioration in the characteristics or performance of a device made available on the market."
+    },
+    "attributes" : [ "external" ],
+    "id" : "7"
+  }, {
+    "iri" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#InSituCorrection",
+    "baseIri" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "InSituCorrection",
+      "en" : "In Situ Correction"
+    },
+    "comment" : {
+      "en" : "A corrective action performed on a medical device at its location of use to mitigate a risk without returning it to the manufacturer."
+    },
+    "attributes" : [ "external" ],
+    "id" : "65",
+    "superClasses" : [ "33" ]
+  }, {
+    "iri" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#SafetyAlert",
+    "baseIri" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "SafetyAlert",
+      "en" : "Safety Alert"
+    },
+    "individuals" : [ {
+      "iri" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#FSCA-001",
+      "baseIri" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9",
+      "labels" : {
+        "IRI-based" : "FSCA-001"
+      }
+    } ],
+    "comment" : {
+      "en" : "A notification issued by the manufacturer to advise users or customers of a risk of harm associated with a medical device and the actions to be taken."
+    },
+    "attributes" : [ "external" ],
+    "id" : "71",
+    "superClasses" : [ "33" ]
+  }, {
+    "iri" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#ImplantableDevice",
+    "baseIri" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "ImplantableDevice",
+      "en" : "Implantable Device"
+    },
+    "subClasses" : [ "30" ],
+    "comment" : {
+      "en" : "A device intended to be totally introduced into the human body, or to replace an epithelial surface, through clinical intervention."
+    },
+    "attributes" : [ "external" ],
+    "id" : "12",
+    "superClasses" : [ "2" ]
+  }, {
+    "iri" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#SelfTestDevice",
+    "baseIri" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "SelfTestDevice",
+      "en" : "Self-Test Device"
+    },
+    "comment" : {
+      "en" : "A device intended by the manufacturer to be able to be used by lay persons in a non-clinical environment."
+    },
+    "attributes" : [ "external" ],
+    "id" : "35",
+    "superClasses" : [ "2" ]
+  }, {
+    "iri" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#FSCA",
+    "baseIri" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "FSCA",
+      "en" : "Field Safety Corrective Action"
+    },
+    "subClasses" : [ "38", "65", "81", "71" ],
+    "comment" : {
+      "en" : "An action taken by a manufacturer to reduce a risk of death or serious deterioration in the state of health associated with the use of a medical device."
+    },
+    "attributes" : [ "external" ],
+    "id" : "33"
+  }, {
+    "iri" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#Risk",
+    "baseIri" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "Risk",
+      "en" : "Risk"
+    },
+    "subClasses" : [ "60", "62", "13", "16", "5", "23", "55" ],
+    "comment" : {
+      "en" : "The combination of the probability of occurrence of harm and the severity of that harm associated with the medical device."
+    },
+    "attributes" : [ "external" ],
+    "id" : "4"
+  }, {
+    "iri" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#UserNotice",
+    "baseIri" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "UserNotice",
+      "en" : "User Notice"
+    },
+    "comment" : {
+      "en" : "A formal communication addressed to users, operators, or patients to provide updated instructions or warnings regarding the safe use of a device."
+    },
+    "attributes" : [ "external" ],
+    "id" : "81",
+    "superClasses" : [ "33" ]
+  }, {
+    "iri" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#ReusableDevice",
+    "baseIri" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "ReusableDevice",
+      "en" : "Reusable Device"
+    },
+    "comment" : {
+      "en" : "A device intended by the manufacturer to be reused after appropriate procedures such as cleaning, disinfection, and sterilization have been carried out."
+    },
+    "attributes" : [ "external" ],
+    "id" : "36",
+    "superClasses" : [ "2" ]
+  } ],
+  "property" : [ {
+    "id" : "0",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "3",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "6",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "8",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "11",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "14",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "22",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "24",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "29",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "31",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "32",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "40",
+    "type" : "owl:disjointWith"
+  }, {
+    "id" : "41",
+    "type" : "owl:disjointWith"
+  }, {
+    "id" : "42",
+    "type" : "owl:someValuesFrom"
+  }, {
+    "id" : "43",
+    "type" : "owl:disjointWith"
+  }, {
+    "id" : "44",
+    "type" : "owl:disjointWith"
+  }, {
+    "id" : "45",
+    "type" : "owl:disjointWith"
+  }, {
+    "id" : "46",
+    "type" : "owl:disjointWith"
+  }, {
+    "id" : "47",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "48",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "50",
+    "type" : "owl:disjointWith"
+  }, {
+    "id" : "51",
+    "type" : "owl:disjointWith"
+  }, {
+    "id" : "52",
+    "type" : "owl:disjointWith"
+  }, {
+    "id" : "53",
+    "type" : "owl:disjointWith"
+  }, {
+    "id" : "54",
+    "type" : "owl:disjointWith"
+  }, {
+    "id" : "56",
+    "type" : "owl:disjointWith"
+  }, {
+    "id" : "57",
+    "type" : "owl:disjointWith"
+  }, {
+    "id" : "58",
+    "type" : "owl:disjointWith"
+  }, {
+    "id" : "59",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "61",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "63",
+    "type" : "owl:allValuesFrom"
+  }, {
+    "id" : "64",
+    "type" : "owl:disjointWith"
+  }, {
+    "id" : "66",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "67",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "68",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "69",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "70",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "72",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "73",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "74",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "75",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "76",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "77",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "78",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "79",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "80",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "82",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "83",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "84",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "85",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "86",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "87",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "88",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "89",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "90",
+    "type" : "rdfs:SubClassOf"
+  } ],
+  "propertyAttribute" : [ {
+    "range" : "2",
+    "domain" : "1",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "0"
+  }, {
+    "iri" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#hasDevice",
+    "baseIri" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9",
+    "range" : "2",
+    "label" : {
+      "IRI-based" : "hasDevice",
+      "en" : "Has Device"
+    },
+    "domain" : "4",
+    "comment" : {
+      "undefined" : "A property that links a manufacturer or a legal agent to the medical devices they are responsible for placing on the market."
+    },
+    "attributes" : [ "object", "external" ],
+    "id" : "3"
+  }, {
+    "iri" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#hasInvolvedDevice",
+    "baseIri" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9",
+    "range" : "2",
+    "label" : {
+      "IRI-based" : "hasInvolvedDevice",
+      "en" : "Has Involved Device"
+    },
+    "domain" : "7",
+    "comment" : {
+      "en" : "Relates a reported incident or corrective action to the specific medical device that was involved or affected."
+    },
+    "attributes" : [ "object", "external" ],
+    "id" : "6"
+  }, {
+    "iri" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#status",
+    "baseIri" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9",
+    "range" : "10",
+    "label" : {
+      "IRI-based" : "status"
+    },
+    "domain" : "9",
+    "attributes" : [ "external", "datatype" ],
+    "id" : "8"
+  }, {
+    "range" : "2",
+    "domain" : "12",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "11"
+  }, {
+    "range" : "2",
+    "domain" : "15",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "14"
+  }, {
+    "range" : "19",
+    "domain" : "21",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "22"
+  }, {
+    "range" : "19",
+    "domain" : "20",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "24"
+  }, {
+    "iri" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#scope",
+    "baseIri" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9",
+    "range" : "28",
+    "label" : {
+      "IRI-based" : "scope"
+    },
+    "domain" : "9",
+    "attributes" : [ "external", "datatype" ],
+    "id" : "29"
+  }, {
+    "iri" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#name",
+    "baseIri" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9",
+    "range" : "27",
+    "label" : {
+      "IRI-based" : "name"
+    },
+    "domain" : "9",
+    "attributes" : [ "external", "datatype" ],
+    "id" : "31"
+  }, {
+    "iri" : "http://www.semanticweb.org/marc/ontologies/2026/3/PAC2#issuedBy",
+    "baseIri" : "http://www.semanticweb.org/marc/ontologies/2026/3/PAC2",
+    "range" : "34",
+    "label" : {
+      "IRI-based" : "issuedBy"
+    },
+    "domain" : "33",
+    "attributes" : [ "object" ],
+    "id" : "32"
+  }, {
+    "range" : "19",
+    "domain" : "34",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "40"
+  }, {
+    "range" : "4",
+    "domain" : "34",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "41"
+  }, {
+    "iri" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#hasInvolvedDevice",
+    "baseIri" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9",
+    "range" : "2",
+    "label" : {
+      "IRI-based" : "hasInvolvedDevice",
+      "en" : "Has Involved Device"
+    },
+    "domain" : "7",
+    "comment" : {
+      "en" : "Relates a reported incident or corrective action to the specific medical device that was involved or affected."
+    },
+    "attributes" : [ "object", "external", "someValues" ],
+    "id" : "42"
+  }, {
+    "range" : "19",
+    "domain" : "4",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "43"
+  }, {
+    "range" : "34",
+    "domain" : "7",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "44"
+  }, {
+    "range" : "19",
+    "domain" : "7",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "45"
+  }, {
+    "range" : "4",
+    "domain" : "7",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "46"
+  }, {
+    "iri" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#hasRiskClass",
+    "baseIri" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9",
+    "range" : "19",
+    "label" : {
+      "IRI-based" : "hasRiskClass",
+      "en" : "Has Risk Class"
+    },
+    "domain" : "2",
+    "comment" : {
+      "en" : "Associates a medical device with its corresponding regulatory risk classification."
+    },
+    "attributes" : [ "object", "external" ],
+    "id" : "47"
+  }, {
+    "iri" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#deviceName",
+    "baseIri" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9",
+    "range" : "37",
+    "label" : {
+      "IRI-based" : "deviceName"
+    },
+    "cardinality" : "1",
+    "domain" : "9",
+    "attributes" : [ "external", "datatype" ],
+    "id" : "48"
+  }, {
+    "range" : "7",
+    "domain" : "2",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "50"
+  }, {
+    "range" : "34",
+    "domain" : "2",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "51"
+  }, {
+    "range" : "4",
+    "domain" : "2",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "52"
+  }, {
+    "range" : "19",
+    "domain" : "2",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "53"
+  }, {
+    "range" : "7",
+    "domain" : "33",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "54"
+  }, {
+    "range" : "34",
+    "domain" : "33",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "56"
+  }, {
+    "range" : "4",
+    "domain" : "33",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "57"
+  }, {
+    "range" : "19",
+    "domain" : "33",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "58"
+  }, {
+    "iri" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#reportedBy",
+    "baseIri" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9",
+    "range" : "34",
+    "label" : {
+      "IRI-based" : "reportedBy",
+      "en" : "Reported By"
+    },
+    "domain" : "7",
+    "comment" : {
+      "en" : "Indicates the manufacturer, competent authority, or agent that officially submitted the incident report to the regulatory system."
+    },
+    "attributes" : [ "object", "external" ],
+    "id" : "59"
+  }, {
+    "iri" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#country",
+    "baseIri" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9",
+    "range" : "26",
+    "label" : {
+      "IRI-based" : "country"
+    },
+    "domain" : "9",
+    "attributes" : [ "external", "datatype" ],
+    "id" : "61"
+  }, {
+    "iri" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#manufacturedBy",
+    "baseIri" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9",
+    "range" : "34",
+    "label" : {
+      "IRI-based" : "manufacturedBy",
+      "en" : "Manufactured By"
+    },
+    "domain" : "2",
+    "comment" : {
+      "en" : "Specifies the manufacturer or legal entity responsible for the design, production, and regulatory compliance of a medical device."
+    },
+    "attributes" : [ "object", "external", "allValues" ],
+    "id" : "63"
+  }, {
+    "range" : "33",
+    "domain" : "2",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "64"
+  }, {
+    "range" : "4",
+    "domain" : "55",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "66"
+  }, {
+    "range" : "4",
+    "domain" : "16",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "67"
+  }, {
+    "iri" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#manufacturer_id",
+    "baseIri" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9",
+    "range" : "25",
+    "label" : {
+      "IRI-based" : "manufacturer_id"
+    },
+    "domain" : "9",
+    "attributes" : [ "external", "datatype" ],
+    "id" : "68"
+  }, {
+    "range" : "4",
+    "domain" : "13",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "69"
+  }, {
+    "range" : "4",
+    "domain" : "23",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "70"
+  }, {
+    "iri" : "http://www.semanticweb.org/marc/ontologies/2026/3/PAC2#affectsManufacturer",
+    "baseIri" : "http://www.semanticweb.org/marc/ontologies/2026/3/PAC2",
+    "range" : "34",
+    "label" : {
+      "IRI-based" : "affectsManufacturer"
+    },
+    "domain" : "7",
+    "attributes" : [ "object" ],
+    "id" : "72"
+  }, {
+    "range" : "4",
+    "domain" : "5",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "73"
+  }, {
+    "range" : "4",
+    "domain" : "62",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "74"
+  }, {
+    "iri" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#manufacturedBy",
+    "baseIri" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9",
+    "range" : "34",
+    "label" : {
+      "IRI-based" : "manufacturedBy",
+      "en" : "Manufactured By"
+    },
+    "domain" : "2",
+    "comment" : {
+      "en" : "Specifies the manufacturer or legal entity responsible for the design, production, and regulatory compliance of a medical device."
+    },
+    "attributes" : [ "object", "external" ],
+    "id" : "75"
+  }, {
+    "range" : "4",
+    "domain" : "60",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "76"
+  }, {
+    "iri" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#resolvesIncident",
+    "baseIri" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9",
+    "range" : "7",
+    "label" : {
+      "IRI-based" : "resolvesIncident",
+      "en" : "Resolves Incident"
+    },
+    "domain" : "33",
+    "comment" : {
+      "en" : "Associates a field safety corrective action (FSCA) with the specific incident or adverse event it aims to address, mitigate, or resolve."
+    },
+    "attributes" : [ "object", "external" ],
+    "id" : "77"
+  }, {
+    "range" : "33",
+    "domain" : "71",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "78"
+  }, {
+    "iri" : "http://www.w3.org/2002/07/owl#topDataProperty",
+    "baseIri" : "http://www.w3.org/2002/07/owl",
+    "range" : "18",
+    "label" : {
+      "IRI-based" : "topDataProperty"
+    },
+    "domain" : "9",
+    "attributes" : [ "external", "datatype" ],
+    "id" : "79"
+  }, {
+    "range" : "33",
+    "domain" : "38",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "80"
+  }, {
+    "range" : "12",
+    "domain" : "30",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "82"
+  }, {
+    "range" : "33",
+    "domain" : "81",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "83"
+  }, {
+    "range" : "33",
+    "domain" : "65",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "84"
+  }, {
+    "iri" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#isImplantable",
+    "baseIri" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9",
+    "range" : "17",
+    "label" : {
+      "IRI-based" : "isImplantable"
+    },
+    "domain" : "9",
+    "attributes" : [ "external", "datatype" ],
+    "id" : "85"
+  }, {
+    "range" : "2",
+    "domain" : "36",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "86"
+  }, {
+    "range" : "2",
+    "domain" : "35",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "87"
+  }, {
+    "range" : "7",
+    "domain" : "39",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "88"
+  }, {
+    "iri" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#hasRisk",
+    "baseIri" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9",
+    "range" : "4",
+    "label" : {
+      "IRI-based" : "hasRisk",
+      "en" : "Has Risk"
+    },
+    "domain" : "7",
+    "comment" : {
+      "en" : "Associates a medical device with a potential hazard or risk profile identified during the risk assessment and management process."
+    },
+    "attributes" : [ "object", "external" ],
+    "id" : "89"
+  }, {
+    "range" : "7",
+    "domain" : "49",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "90"
+  } ]
+}

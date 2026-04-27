@@ -1,0 +1,911 @@
+[ {
+  "@id" : "_:genid1",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
+    "@id" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#Manufacturer"
+  } ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#manufacturedBy"
+  } ]
+}, {
+  "@id" : "_:genid11",
+  "@type" : [ "http://www.w3.org/2003/11/swrl#Imp" ],
+  "http://www.w3.org/2003/11/swrl#body" : [ {
+    "@list" : [ {
+      "@id" : "_:genid19"
+    }, {
+      "@id" : "_:genid17"
+    }, {
+      "@id" : "_:genid15"
+    }, {
+      "@id" : "_:genid13"
+    } ]
+  } ],
+  "http://www.w3.org/2003/11/swrl#head" : [ {
+    "@list" : [ {
+      "@id" : "_:genid21"
+    } ]
+  } ]
+}, {
+  "@id" : "_:genid13",
+  "@type" : [ "http://www.w3.org/2003/11/swrl#IndividualPropertyAtom" ],
+  "http://www.w3.org/2003/11/swrl#argument1" : [ {
+    "@id" : "urn:swrl:var#d"
+  } ],
+  "http://www.w3.org/2003/11/swrl#argument2" : [ {
+    "@id" : "urn:swrl:var#m"
+  } ],
+  "http://www.w3.org/2003/11/swrl#propertyPredicate" : [ {
+    "@id" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#manufacturedBy"
+  } ]
+}, {
+  "@id" : "_:genid15",
+  "@type" : [ "http://www.w3.org/2003/11/swrl#IndividualPropertyAtom" ],
+  "http://www.w3.org/2003/11/swrl#argument1" : [ {
+    "@id" : "urn:swrl:var#i"
+  } ],
+  "http://www.w3.org/2003/11/swrl#argument2" : [ {
+    "@id" : "urn:swrl:var#d"
+  } ],
+  "http://www.w3.org/2003/11/swrl#propertyPredicate" : [ {
+    "@id" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#hasInvolvedDevice"
+  } ]
+}, {
+  "@id" : "_:genid17",
+  "@type" : [ "http://www.w3.org/2003/11/swrl#IndividualPropertyAtom" ],
+  "http://www.w3.org/2003/11/swrl#argument1" : [ {
+    "@id" : "urn:swrl:var#c"
+  } ],
+  "http://www.w3.org/2003/11/swrl#argument2" : [ {
+    "@id" : "urn:swrl:var#i"
+  } ],
+  "http://www.w3.org/2003/11/swrl#propertyPredicate" : [ {
+    "@id" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#resolvesIncident"
+  } ]
+}, {
+  "@id" : "_:genid19",
+  "@type" : [ "http://www.w3.org/2003/11/swrl#ClassAtom" ],
+  "http://www.w3.org/2003/11/swrl#argument1" : [ {
+    "@id" : "urn:swrl:var#c"
+  } ],
+  "http://www.w3.org/2003/11/swrl#classPredicate" : [ {
+    "@id" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#FSCA"
+  } ]
+}, {
+  "@id" : "_:genid2",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onDataRange" : [ {
+    "@id" : "http://www.w3.org/2001/XMLSchema#string"
+  } ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#deviceName"
+  } ],
+  "http://www.w3.org/2002/07/owl#qualifiedCardinality" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
+    "@value" : "1"
+  } ]
+}, {
+  "@id" : "_:genid21",
+  "@type" : [ "http://www.w3.org/2003/11/swrl#IndividualPropertyAtom" ],
+  "http://www.w3.org/2003/11/swrl#argument1" : [ {
+    "@id" : "urn:swrl:var#c"
+  } ],
+  "http://www.w3.org/2003/11/swrl#argument2" : [ {
+    "@id" : "urn:swrl:var#m"
+  } ],
+  "http://www.w3.org/2003/11/swrl#propertyPredicate" : [ {
+    "@id" : "http://www.semanticweb.org/marc/ontologies/2026/3/PAC2#issuedBy"
+  } ]
+}, {
+  "@id" : "_:genid22",
+  "@type" : [ "http://www.w3.org/2003/11/swrl#Imp" ],
+  "http://www.w3.org/2003/11/swrl#body" : [ {
+    "@list" : [ {
+      "@id" : "_:genid28"
+    }, {
+      "@id" : "_:genid26"
+    }, {
+      "@id" : "_:genid24"
+    } ]
+  } ],
+  "http://www.w3.org/2003/11/swrl#head" : [ {
+    "@list" : [ {
+      "@id" : "_:genid30"
+    } ]
+  } ]
+}, {
+  "@id" : "_:genid24",
+  "@type" : [ "http://www.w3.org/2003/11/swrl#IndividualPropertyAtom" ],
+  "http://www.w3.org/2003/11/swrl#argument1" : [ {
+    "@id" : "urn:swrl:var#i"
+  } ],
+  "http://www.w3.org/2003/11/swrl#argument2" : [ {
+    "@id" : "urn:swrl:var#d"
+  } ],
+  "http://www.w3.org/2003/11/swrl#propertyPredicate" : [ {
+    "@id" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#hasInvolvedDevice"
+  } ]
+}, {
+  "@id" : "_:genid26",
+  "@type" : [ "http://www.w3.org/2003/11/swrl#ClassAtom" ],
+  "http://www.w3.org/2003/11/swrl#argument1" : [ {
+    "@id" : "urn:swrl:var#d"
+  } ],
+  "http://www.w3.org/2003/11/swrl#classPredicate" : [ {
+    "@id" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#ImplantableDevice"
+  } ]
+}, {
+  "@id" : "_:genid28",
+  "@type" : [ "http://www.w3.org/2003/11/swrl#ClassAtom" ],
+  "http://www.w3.org/2003/11/swrl#argument1" : [ {
+    "@id" : "urn:swrl:var#i"
+  } ],
+  "http://www.w3.org/2003/11/swrl#classPredicate" : [ {
+    "@id" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#Incident"
+  } ]
+}, {
+  "@id" : "_:genid3",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#hasInvolvedDevice"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#Device"
+  } ]
+}, {
+  "@id" : "_:genid30",
+  "@type" : [ "http://www.w3.org/2003/11/swrl#ClassAtom" ],
+  "http://www.w3.org/2003/11/swrl#argument1" : [ {
+    "@id" : "urn:swrl:var#i"
+  } ],
+  "http://www.w3.org/2003/11/swrl#classPredicate" : [ {
+    "@id" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#SeriousIncident"
+  } ]
+}, {
+  "@id" : "_:genid31",
+  "@type" : [ "http://www.w3.org/2003/11/swrl#Imp" ],
+  "http://www.w3.org/2003/11/swrl#body" : [ {
+    "@list" : [ {
+      "@id" : "_:genid37"
+    }, {
+      "@id" : "_:genid35"
+    }, {
+      "@id" : "_:genid33"
+    } ]
+  } ],
+  "http://www.w3.org/2003/11/swrl#head" : [ {
+    "@list" : [ {
+      "@id" : "_:genid39"
+    } ]
+  } ]
+}, {
+  "@id" : "_:genid33",
+  "@type" : [ "http://www.w3.org/2003/11/swrl#IndividualPropertyAtom" ],
+  "http://www.w3.org/2003/11/swrl#argument1" : [ {
+    "@id" : "urn:swrl:var#d"
+  } ],
+  "http://www.w3.org/2003/11/swrl#argument2" : [ {
+    "@id" : "urn:swrl:var#m"
+  } ],
+  "http://www.w3.org/2003/11/swrl#propertyPredicate" : [ {
+    "@id" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#manufacturedBy"
+  } ]
+}, {
+  "@id" : "_:genid35",
+  "@type" : [ "http://www.w3.org/2003/11/swrl#IndividualPropertyAtom" ],
+  "http://www.w3.org/2003/11/swrl#argument1" : [ {
+    "@id" : "urn:swrl:var#i"
+  } ],
+  "http://www.w3.org/2003/11/swrl#argument2" : [ {
+    "@id" : "urn:swrl:var#d"
+  } ],
+  "http://www.w3.org/2003/11/swrl#propertyPredicate" : [ {
+    "@id" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#hasInvolvedDevice"
+  } ]
+}, {
+  "@id" : "_:genid37",
+  "@type" : [ "http://www.w3.org/2003/11/swrl#ClassAtom" ],
+  "http://www.w3.org/2003/11/swrl#argument1" : [ {
+    "@id" : "urn:swrl:var#i"
+  } ],
+  "http://www.w3.org/2003/11/swrl#classPredicate" : [ {
+    "@id" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#Incident"
+  } ]
+}, {
+  "@id" : "_:genid39",
+  "@type" : [ "http://www.w3.org/2003/11/swrl#IndividualPropertyAtom" ],
+  "http://www.w3.org/2003/11/swrl#argument1" : [ {
+    "@id" : "urn:swrl:var#i"
+  } ],
+  "http://www.w3.org/2003/11/swrl#argument2" : [ {
+    "@id" : "urn:swrl:var#m"
+  } ],
+  "http://www.w3.org/2003/11/swrl#propertyPredicate" : [ {
+    "@id" : "http://www.semanticweb.org/marc/ontologies/2026/3/PAC2#affectsManufacturer"
+  } ]
+}, {
+  "@id" : "_:genid4",
+  "@type" : [ "http://www.w3.org/2002/07/owl#AllDisjointClasses" ],
+  "http://www.w3.org/2002/07/owl#members" : [ {
+    "@list" : [ {
+      "@id" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#Device"
+    }, {
+      "@id" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#FSCA"
+    }, {
+      "@id" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#Incident"
+    }, {
+      "@id" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#Manufacturer"
+    }, {
+      "@id" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#Risk"
+    }, {
+      "@id" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#RiskClass"
+    } ]
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/marc/ontologies/2026/3/PAC2",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Ontology" ]
+}, {
+  "@id" : "http://www.semanticweb.org/marc/ontologies/2026/3/PAC2#affectsManufacturer",
+  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#Incident"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#Manufacturer"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/marc/ontologies/2026/3/PAC2#issuedBy",
+  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#FSCA"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#Manufacturer"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#ActiveDevice",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "A medical device whose operation depends on a source of energy other than that generated by the human body for that purpose."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "Active Device"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#Device"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#ActiveImplantableDevice",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "An active medical device which is intended to be totally or partially introduced, surgically or medically, into the human body and is intended to remain after the procedure."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "Active Implantable Device"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#ImplantableDevice"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#CibersecurityRisk",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "A risk related to the unauthorized access, modification, or disruption of software and IT components within a medical device."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "Cybersecurity Risk"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#Risk"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#ClassA",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#IVDRClass"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#ClassB",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#IVDRClass"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#ClassC",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#IVDRClass"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#ClassD",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#IVDRClass"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#ClassI",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#MDRClass"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#ClassIII",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#MDRClass"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#ClassIIa",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#MDRClass"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#ClassIIb",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#MDRClass"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#ContaminationRisk",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "The risk of unintended presence of harmful substances, pathogens, or impurities in or on the medical device."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "Contamination Risk"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#Risk"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#DEV-001",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#deviceName" : [ {
+    "@value" : "HeartMate 3 LVAD"
+  } ],
+  "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#isImplantable" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#boolean",
+    "@value" : "true"
+  } ],
+  "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#manufacturedBy" : [ {
+    "@id" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#MAN-001"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#ActiveImplantableDevice"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#Device",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Any article intended by the manufacturer to be used for human beings for a medical purpose."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "Device"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#seeAlso" : [ {
+    "@value" : "http://dbpedia.org/resource/Medical_device"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "_:genid1"
+  }, {
+    "@id" : "_:genid2"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#DiagnosticRisk",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "The risk associated with an incorrect, delayed, or missed diagnosis resulting from a failure or malfunction of an in vitro diagnostic device."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "Diagnostic Risk"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#Risk"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#FSCA",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "An action taken by a manufacturer to reduce a risk of death or serious deterioration in the state of health associated with the use of a medical device."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "Field Safety Corrective Action"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#FSCA-001",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#resolvesIncident" : [ {
+    "@id" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#INC-001"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#SafetyAlert"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#INC-001",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#hasInvolvedDevice" : [ {
+    "@id" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#DEV-001"
+  } ],
+  "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#hasRisk" : [ {
+    "@id" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#RSK-003"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#SeriousIncident"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#IVDRClass",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "The risk-based classification framework for in vitro diagnostic devices according to the IVDR regulation (Classes A, B, C, D)."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "IVDR Class"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#RiskClass"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#ImplantableDevice",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "A device intended to be totally introduced into the human body, or to replace an epithelial surface, through clinical intervention."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "Implantable Device"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#Device"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#InSituCorrection",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "A corrective action performed on a medical device at its location of use to mitigate a risk without returning it to the manufacturer."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "In Situ Correction"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#FSCA"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#InVitroDiagnosticDevice",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "A device intended by the manufacturer for the examination of specimens derived from the human body, solely or principally to provide information."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "In Vitro Diagnostic Device"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#Device"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#Incident",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Any malfunction or deterioration in the characteristics or performance of a device made available on the market."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "Incident"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "_:genid3"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#InfectionRisk",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "The risk of transmission of infectious agents to a patient, user, or third party associated with the use of the device."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "Infection Risk"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#Risk"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#InjuryRisk",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "The potential of the device to cause physical trauma or tissue damage to the patient or user."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "Injury Risk"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#Risk"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#MAN-001",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#country" : [ {
+    "@value" : "Ireland"
+  } ],
+  "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#manufacturer_id" : [ {
+    "@value" : "MAN-001"
+  } ],
+  "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#name" : [ {
+    "@value" : "Medtronic plc"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#Manufacturer"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#seeAlso" : [ {
+    "@value" : "http://dbpedia.org/resource/Medtronic"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#MDRClass",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "The risk-based classification framework for medical devices according to the MDR regulation (Classes I, IIa, IIb, III)."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "MDR Class"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#seeAlso" : [ {
+    "@value" : "http://dbpedia.org/resource/Medical_device_directive"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#RiskClass"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#MalfunctionRisk",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "The probability of a failure of a device to perform in accordance with its intended purpose when used in accordance with the manufacturer's instructions.en"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "Malfunction Risk"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#Risk"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#Manufacturer",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "A natural or legal person with responsibility for the design, manufacture, packaging, and labelling of a device before it is placed on the market."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "Manufacturer"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#MaterialRisk",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "A risk associated with the physical, chemical, or biological properties of the materials used in the construction of the medical device."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "Material Risk"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#Risk"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#NearMissIncident",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "An event that could have led to adverse consequences but did not, either by chance or through timely intervention."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "Near Miss Incident"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#Incident"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#RSK-003",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#hasDevice" : [ {
+    "@id" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#DEV-001"
+  } ],
+  "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#scope" : [ {
+    "@value" : "All HeartMate 3 LVAD units implanted since 2020"
+  } ],
+  "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#status" : [ {
+    "@value" : "Open"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#InjuryRisk"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#Recall",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Any measure aimed at achieving the return of a medical device that has already been made available to the end user."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "Recall"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#FSCA"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#ReusableDevice",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "A device intended by the manufacturer to be reused after appropriate procedures such as cleaning, disinfection, and sterilization have been carried out."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "Reusable Device"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#Device"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#Risk",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "The combination of the probability of occurrence of harm and the severity of that harm associated with the medical device."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "Risk"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#RiskClass",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "The regulatory classification assigned to a medical device based on its intended purpose and inherent risks."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "Risk Class"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#SafetyAlert",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "A notification issued by the manufacturer to advise users or customers of a risk of harm associated with a medical device and the actions to be taken."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "Safety Alert"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#FSCA"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#SelfTestDevice",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "A device intended by the manufacturer to be able to be used by lay persons in a non-clinical environment."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "Self-Test Device"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#Device"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#SeriousIncident",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "An incident that directly or indirectly led, might have led, or might lead to the death of a patient or user, or to a temporary or permanent serious deterioration of their state of health."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "Serious Incident"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#Incident"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#UserNotice",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "A formal communication addressed to users, operators, or patients to provide updated instructions or warnings regarding the safe use of a device."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "User Notice"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#FSCA"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#country",
+  "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ]
+}, {
+  "@id" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#deviceName",
+  "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ]
+}, {
+  "@id" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#hasDevice",
+  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@value" : "A property that links a manufacturer or a legal agent to the medical devices they are responsible for placing on the market."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#Risk"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "Has Device"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#Device"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#hasInvolvedDevice",
+  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Relates a reported incident or corrective action to the specific medical device that was involved or affected."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#Incident"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "Has Involved Device"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#Device"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#hasRisk",
+  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Associates a medical device with a potential hazard or risk profile identified during the risk assessment and management process."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#Incident"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "Has Risk"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#Risk"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#hasRiskClass",
+  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Associates a medical device with its corresponding regulatory risk classification."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#Device"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "Has Risk Class"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#RiskClass"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#isImplantable",
+  "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ]
+}, {
+  "@id" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#manufacturedBy",
+  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Specifies the manufacturer or legal entity responsible for the design, production, and regulatory compliance of a medical device."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#Device"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "Manufactured By"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#Manufacturer"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#manufacturer_id",
+  "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ]
+}, {
+  "@id" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#name",
+  "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ]
+}, {
+  "@id" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#reportedBy",
+  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Indicates the manufacturer, competent authority, or agent that officially submitted the incident report to the regulatory system."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#Incident"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "Reported By"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#Manufacturer"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#resolvesIncident",
+  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Associates a field safety corrective action (FSCA) with the specific incident or adverse event it aims to address, mitigate, or resolve."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#FSCA"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "Resolves Incident"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#Incident"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#scope",
+  "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#subPropertyOf" : [ {
+    "@id" : "http://www.w3.org/2002/07/owl#topDataProperty"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#status",
+  "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ]
+}, {
+  "@id" : "urn:swrl:var#c",
+  "@type" : [ "http://www.w3.org/2003/11/swrl#Variable" ]
+}, {
+  "@id" : "urn:swrl:var#d",
+  "@type" : [ "http://www.w3.org/2003/11/swrl#Variable" ]
+}, {
+  "@id" : "urn:swrl:var#i",
+  "@type" : [ "http://www.w3.org/2003/11/swrl#Variable" ]
+}, {
+  "@id" : "urn:swrl:var#m",
+  "@type" : [ "http://www.w3.org/2003/11/swrl#Variable" ]
+} ]

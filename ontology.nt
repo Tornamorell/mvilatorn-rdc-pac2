@@ -1,0 +1,493 @@
+<http://www.semanticweb.org/marc/ontologies/2026/3/PAC2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Ontology> .
+# 
+# 
+# #################################################################
+# #
+# #    Object Properties
+# #
+# #################################################################
+# 
+# 
+# http://www.semanticweb.org/marc/ontologies/2026/3/PAC2#affectsManufacturer
+<http://www.semanticweb.org/marc/ontologies/2026/3/PAC2#affectsManufacturer> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<http://www.semanticweb.org/marc/ontologies/2026/3/PAC2#affectsManufacturer> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#Incident> .
+<http://www.semanticweb.org/marc/ontologies/2026/3/PAC2#affectsManufacturer> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#Manufacturer> .
+# 
+# http://www.semanticweb.org/marc/ontologies/2026/3/PAC2#issuedBy
+<http://www.semanticweb.org/marc/ontologies/2026/3/PAC2#issuedBy> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<http://www.semanticweb.org/marc/ontologies/2026/3/PAC2#issuedBy> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#FSCA> .
+<http://www.semanticweb.org/marc/ontologies/2026/3/PAC2#issuedBy> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#Manufacturer> .
+# 
+# http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#hasDevice
+<http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#hasDevice> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#hasDevice> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#Risk> .
+<http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#hasDevice> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#Device> .
+<http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#hasDevice> <http://www.w3.org/2000/01/rdf-schema#comment> "A property that links a manufacturer or a legal agent to the medical devices they are responsible for placing on the market." .
+<http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#hasDevice> <http://www.w3.org/2000/01/rdf-schema#label> "Has Device"@en .
+# 
+# http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#hasInvolvedDevice
+<http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#hasInvolvedDevice> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#hasInvolvedDevice> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#Incident> .
+<http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#hasInvolvedDevice> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#Device> .
+<http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#hasInvolvedDevice> <http://www.w3.org/2000/01/rdf-schema#comment> "Relates a reported incident or corrective action to the specific medical device that was involved or affected."@en .
+<http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#hasInvolvedDevice> <http://www.w3.org/2000/01/rdf-schema#label> "Has Involved Device"@en .
+# 
+# http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#hasRisk
+<http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#hasRisk> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#hasRisk> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#Incident> .
+<http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#hasRisk> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#Risk> .
+<http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#hasRisk> <http://www.w3.org/2000/01/rdf-schema#comment> "Associates a medical device with a potential hazard or risk profile identified during the risk assessment and management process."@en .
+<http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#hasRisk> <http://www.w3.org/2000/01/rdf-schema#label> "Has Risk"@en .
+# 
+# http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#hasRiskClass
+<http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#hasRiskClass> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#hasRiskClass> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#Device> .
+<http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#hasRiskClass> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#RiskClass> .
+<http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#hasRiskClass> <http://www.w3.org/2000/01/rdf-schema#comment> "Associates a medical device with its corresponding regulatory risk classification."@en .
+<http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#hasRiskClass> <http://www.w3.org/2000/01/rdf-schema#label> "Has Risk Class"@en .
+# 
+# http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#manufacturedBy
+<http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#manufacturedBy> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#manufacturedBy> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#Device> .
+<http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#manufacturedBy> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#Manufacturer> .
+<http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#manufacturedBy> <http://www.w3.org/2000/01/rdf-schema#comment> "Specifies the manufacturer or legal entity responsible for the design, production, and regulatory compliance of a medical device."@en .
+<http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#manufacturedBy> <http://www.w3.org/2000/01/rdf-schema#label> "Manufactured By"@en .
+# 
+# http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#reportedBy
+<http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#reportedBy> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#reportedBy> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#Incident> .
+<http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#reportedBy> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#Manufacturer> .
+<http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#reportedBy> <http://www.w3.org/2000/01/rdf-schema#comment> "Indicates the manufacturer, competent authority, or agent that officially submitted the incident report to the regulatory system."@en .
+<http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#reportedBy> <http://www.w3.org/2000/01/rdf-schema#label> "Reported By"@en .
+# 
+# http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#resolvesIncident
+<http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#resolvesIncident> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#resolvesIncident> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#FSCA> .
+<http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#resolvesIncident> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#Incident> .
+<http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#resolvesIncident> <http://www.w3.org/2000/01/rdf-schema#comment> "Associates a field safety corrective action (FSCA) with the specific incident or adverse event it aims to address, mitigate, or resolve."@en .
+<http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#resolvesIncident> <http://www.w3.org/2000/01/rdf-schema#label> "Resolves Incident"@en .
+# 
+# 
+# 
+# #################################################################
+# #
+# #    Data properties
+# #
+# #################################################################
+# 
+# 
+# http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#country
+<http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#country> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+# 
+# http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#deviceName
+<http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#deviceName> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+# 
+# http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#isImplantable
+<http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#isImplantable> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+# 
+# http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#manufacturer_id
+<http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#manufacturer_id> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+# 
+# http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#name
+<http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#name> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+# 
+# http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#scope
+<http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#scope> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#scope> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://www.w3.org/2002/07/owl#topDataProperty> .
+# 
+# http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#status
+<http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#status> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+# 
+# 
+# 
+# #################################################################
+# #
+# #    Classes
+# #
+# #################################################################
+# 
+# 
+# http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#ActiveDevice
+<http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#ActiveDevice> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#ActiveDevice> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#Device> .
+<http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#ActiveDevice> <http://www.w3.org/2000/01/rdf-schema#comment> "A medical device whose operation depends on a source of energy other than that generated by the human body for that purpose."@en .
+<http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#ActiveDevice> <http://www.w3.org/2000/01/rdf-schema#label> "Active Device"@en .
+# 
+# http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#ActiveImplantableDevice
+<http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#ActiveImplantableDevice> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#ActiveImplantableDevice> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#ImplantableDevice> .
+<http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#ActiveImplantableDevice> <http://www.w3.org/2000/01/rdf-schema#comment> "An active medical device which is intended to be totally or partially introduced, surgically or medically, into the human body and is intended to remain after the procedure."@en .
+<http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#ActiveImplantableDevice> <http://www.w3.org/2000/01/rdf-schema#label> "Active Implantable Device"@en .
+# 
+# http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#CibersecurityRisk
+<http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#CibersecurityRisk> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#CibersecurityRisk> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#Risk> .
+<http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#CibersecurityRisk> <http://www.w3.org/2000/01/rdf-schema#comment> "A risk related to the unauthorized access, modification, or disruption of software and IT components within a medical device."@en .
+<http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#CibersecurityRisk> <http://www.w3.org/2000/01/rdf-schema#label> "Cybersecurity Risk"@en .
+# 
+# http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#ContaminationRisk
+<http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#ContaminationRisk> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#ContaminationRisk> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#Risk> .
+<http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#ContaminationRisk> <http://www.w3.org/2000/01/rdf-schema#comment> "The risk of unintended presence of harmful substances, pathogens, or impurities in or on the medical device."@en .
+<http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#ContaminationRisk> <http://www.w3.org/2000/01/rdf-schema#label> "Contamination Risk"@en .
+# 
+# http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#Device
+<http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#Device> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#Device> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid1 .
+_:genid1 <http://www.w3.org/2002/07/owl#allValuesFrom> <http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#Manufacturer> .
+_:genid1 <http://www.w3.org/2002/07/owl#onProperty> <http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#manufacturedBy> .
+_:genid1 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#Device> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid2 .
+_:genid2 <http://www.w3.org/2002/07/owl#onDataRange> <http://www.w3.org/2001/XMLSchema#string> .
+_:genid2 <http://www.w3.org/2002/07/owl#qualifiedCardinality> "1"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+_:genid2 <http://www.w3.org/2002/07/owl#onProperty> <http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#deviceName> .
+_:genid2 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#Device> <http://www.w3.org/2000/01/rdf-schema#comment> "Any article intended by the manufacturer to be used for human beings for a medical purpose."@en .
+<http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#Device> <http://www.w3.org/2000/01/rdf-schema#label> "Device"@en .
+<http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#Device> <http://www.w3.org/2000/01/rdf-schema#seeAlso> "http://dbpedia.org/resource/Medical_device" .
+# 
+# http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#DiagnosticRisk
+<http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#DiagnosticRisk> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#DiagnosticRisk> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#Risk> .
+<http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#DiagnosticRisk> <http://www.w3.org/2000/01/rdf-schema#comment> "The risk associated with an incorrect, delayed, or missed diagnosis resulting from a failure or malfunction of an in vitro diagnostic device."@en .
+<http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#DiagnosticRisk> <http://www.w3.org/2000/01/rdf-schema#label> "Diagnostic Risk"@en .
+# 
+# http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#FSCA
+<http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#FSCA> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#FSCA> <http://www.w3.org/2000/01/rdf-schema#comment> "An action taken by a manufacturer to reduce a risk of death or serious deterioration in the state of health associated with the use of a medical device."@en .
+<http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#FSCA> <http://www.w3.org/2000/01/rdf-schema#label> "Field Safety Corrective Action"@en .
+# 
+# http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#IVDRClass
+<http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#IVDRClass> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#IVDRClass> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#RiskClass> .
+<http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#IVDRClass> <http://www.w3.org/2000/01/rdf-schema#comment> "The risk-based classification framework for in vitro diagnostic devices according to the IVDR regulation (Classes A, B, C, D)."@en .
+<http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#IVDRClass> <http://www.w3.org/2000/01/rdf-schema#label> "IVDR Class"@en .
+# 
+# http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#ImplantableDevice
+<http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#ImplantableDevice> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#ImplantableDevice> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#Device> .
+<http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#ImplantableDevice> <http://www.w3.org/2000/01/rdf-schema#comment> "A device intended to be totally introduced into the human body, or to replace an epithelial surface, through clinical intervention."@en .
+<http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#ImplantableDevice> <http://www.w3.org/2000/01/rdf-schema#label> "Implantable Device"@en .
+# 
+# http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#InSituCorrection
+<http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#InSituCorrection> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#InSituCorrection> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#FSCA> .
+<http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#InSituCorrection> <http://www.w3.org/2000/01/rdf-schema#comment> "A corrective action performed on a medical device at its location of use to mitigate a risk without returning it to the manufacturer."@en .
+<http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#InSituCorrection> <http://www.w3.org/2000/01/rdf-schema#label> "In Situ Correction"@en .
+# 
+# http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#InVitroDiagnosticDevice
+<http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#InVitroDiagnosticDevice> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#InVitroDiagnosticDevice> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#Device> .
+<http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#InVitroDiagnosticDevice> <http://www.w3.org/2000/01/rdf-schema#comment> "A device intended by the manufacturer for the examination of specimens derived from the human body, solely or principally to provide information."@en .
+<http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#InVitroDiagnosticDevice> <http://www.w3.org/2000/01/rdf-schema#label> "In Vitro Diagnostic Device"@en .
+# 
+# http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#Incident
+<http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#Incident> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#Incident> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid3 .
+_:genid3 <http://www.w3.org/2002/07/owl#someValuesFrom> <http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#Device> .
+_:genid3 <http://www.w3.org/2002/07/owl#onProperty> <http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#hasInvolvedDevice> .
+_:genid3 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#Incident> <http://www.w3.org/2000/01/rdf-schema#comment> "Any malfunction or deterioration in the characteristics or performance of a device made available on the market."@en .
+<http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#Incident> <http://www.w3.org/2000/01/rdf-schema#label> "Incident"@en .
+# 
+# http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#InfectionRisk
+<http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#InfectionRisk> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#InfectionRisk> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#Risk> .
+<http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#InfectionRisk> <http://www.w3.org/2000/01/rdf-schema#comment> "The risk of transmission of infectious agents to a patient, user, or third party associated with the use of the device."@en .
+<http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#InfectionRisk> <http://www.w3.org/2000/01/rdf-schema#label> "Infection Risk"@en .
+# 
+# http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#InjuryRisk
+<http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#InjuryRisk> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#InjuryRisk> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#Risk> .
+<http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#InjuryRisk> <http://www.w3.org/2000/01/rdf-schema#comment> "The potential of the device to cause physical trauma or tissue damage to the patient or user."@en .
+<http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#InjuryRisk> <http://www.w3.org/2000/01/rdf-schema#label> "Injury Risk"@en .
+# 
+# http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#MDRClass
+<http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#MDRClass> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#MDRClass> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#RiskClass> .
+<http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#MDRClass> <http://www.w3.org/2000/01/rdf-schema#comment> "The risk-based classification framework for medical devices according to the MDR regulation (Classes I, IIa, IIb, III)."@en .
+<http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#MDRClass> <http://www.w3.org/2000/01/rdf-schema#label> "MDR Class"@en .
+<http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#MDRClass> <http://www.w3.org/2000/01/rdf-schema#seeAlso> "http://dbpedia.org/resource/Medical_device_directive" .
+# 
+# http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#MalfunctionRisk
+<http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#MalfunctionRisk> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#MalfunctionRisk> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#Risk> .
+<http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#MalfunctionRisk> <http://www.w3.org/2000/01/rdf-schema#comment> "The probability of a failure of a device to perform in accordance with its intended purpose when used in accordance with the manufacturer's instructions.en"@en .
+<http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#MalfunctionRisk> <http://www.w3.org/2000/01/rdf-schema#label> "Malfunction Risk"@en .
+# 
+# http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#Manufacturer
+<http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#Manufacturer> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#Manufacturer> <http://www.w3.org/2000/01/rdf-schema#comment> "A natural or legal person with responsibility for the design, manufacture, packaging, and labelling of a device before it is placed on the market."@en .
+<http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#Manufacturer> <http://www.w3.org/2000/01/rdf-schema#label> "Manufacturer"@en .
+# 
+# http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#MaterialRisk
+<http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#MaterialRisk> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#MaterialRisk> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#Risk> .
+<http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#MaterialRisk> <http://www.w3.org/2000/01/rdf-schema#comment> "A risk associated with the physical, chemical, or biological properties of the materials used in the construction of the medical device."@en .
+<http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#MaterialRisk> <http://www.w3.org/2000/01/rdf-schema#label> "Material Risk"@en .
+# 
+# http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#NearMissIncident
+<http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#NearMissIncident> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#NearMissIncident> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#Incident> .
+<http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#NearMissIncident> <http://www.w3.org/2000/01/rdf-schema#comment> "An event that could have led to adverse consequences but did not, either by chance or through timely intervention."@en .
+<http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#NearMissIncident> <http://www.w3.org/2000/01/rdf-schema#label> "Near Miss Incident"@en .
+# 
+# http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#Recall
+<http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#Recall> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#Recall> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#FSCA> .
+<http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#Recall> <http://www.w3.org/2000/01/rdf-schema#comment> "Any measure aimed at achieving the return of a medical device that has already been made available to the end user."@en .
+<http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#Recall> <http://www.w3.org/2000/01/rdf-schema#label> "Recall"@en .
+# 
+# http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#ReusableDevice
+<http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#ReusableDevice> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#ReusableDevice> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#Device> .
+<http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#ReusableDevice> <http://www.w3.org/2000/01/rdf-schema#comment> "A device intended by the manufacturer to be reused after appropriate procedures such as cleaning, disinfection, and sterilization have been carried out."@en .
+<http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#ReusableDevice> <http://www.w3.org/2000/01/rdf-schema#label> "Reusable Device"@en .
+# 
+# http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#Risk
+<http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#Risk> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#Risk> <http://www.w3.org/2000/01/rdf-schema#comment> "The combination of the probability of occurrence of harm and the severity of that harm associated with the medical device."@en .
+<http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#Risk> <http://www.w3.org/2000/01/rdf-schema#label> "Risk"@en .
+# 
+# http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#RiskClass
+<http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#RiskClass> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#RiskClass> <http://www.w3.org/2000/01/rdf-schema#comment> "The regulatory classification assigned to a medical device based on its intended purpose and inherent risks."@en .
+<http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#RiskClass> <http://www.w3.org/2000/01/rdf-schema#label> "Risk Class"@en .
+# 
+# http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#SafetyAlert
+<http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#SafetyAlert> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#SafetyAlert> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#FSCA> .
+<http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#SafetyAlert> <http://www.w3.org/2000/01/rdf-schema#comment> "A notification issued by the manufacturer to advise users or customers of a risk of harm associated with a medical device and the actions to be taken."@en .
+<http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#SafetyAlert> <http://www.w3.org/2000/01/rdf-schema#label> "Safety Alert"@en .
+# 
+# http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#SelfTestDevice
+<http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#SelfTestDevice> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#SelfTestDevice> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#Device> .
+<http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#SelfTestDevice> <http://www.w3.org/2000/01/rdf-schema#comment> "A device intended by the manufacturer to be able to be used by lay persons in a non-clinical environment."@en .
+<http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#SelfTestDevice> <http://www.w3.org/2000/01/rdf-schema#label> "Self-Test Device"@en .
+# 
+# http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#SeriousIncident
+<http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#SeriousIncident> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#SeriousIncident> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#Incident> .
+<http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#SeriousIncident> <http://www.w3.org/2000/01/rdf-schema#comment> "An incident that directly or indirectly led, might have led, or might lead to the death of a patient or user, or to a temporary or permanent serious deterioration of their state of health."@en .
+<http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#SeriousIncident> <http://www.w3.org/2000/01/rdf-schema#label> "Serious Incident"@en .
+# 
+# http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#UserNotice
+<http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#UserNotice> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#UserNotice> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#FSCA> .
+<http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#UserNotice> <http://www.w3.org/2000/01/rdf-schema#comment> "A formal communication addressed to users, operators, or patients to provide updated instructions or warnings regarding the safe use of a device."@en .
+<http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#UserNotice> <http://www.w3.org/2000/01/rdf-schema#label> "User Notice"@en .
+# 
+# 
+# 
+# #################################################################
+# #
+# #    Individuals
+# #
+# #################################################################
+# 
+# 
+# http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#ClassA
+<http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#ClassA> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#ClassA> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#IVDRClass> .
+# 
+# http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#ClassB
+<http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#ClassB> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#ClassB> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#IVDRClass> .
+# 
+# http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#ClassC
+<http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#ClassC> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#ClassC> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#IVDRClass> .
+# 
+# http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#ClassD
+<http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#ClassD> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#ClassD> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#IVDRClass> .
+# 
+# http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#ClassI
+<http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#ClassI> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#ClassI> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#MDRClass> .
+# 
+# http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#ClassIII
+<http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#ClassIII> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#ClassIII> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#MDRClass> .
+# 
+# http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#ClassIIa
+<http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#ClassIIa> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#ClassIIa> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#MDRClass> .
+# 
+# http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#ClassIIb
+<http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#ClassIIb> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#ClassIIb> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#MDRClass> .
+# 
+# http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#DEV-001
+<http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#DEV-001> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#DEV-001> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#ActiveImplantableDevice> .
+<http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#DEV-001> <http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#manufacturedBy> <http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#MAN-001> .
+<http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#DEV-001> <http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#deviceName> "HeartMate 3 LVAD" .
+<http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#DEV-001> <http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#isImplantable> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+# 
+# http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#FSCA-001
+<http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#FSCA-001> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#FSCA-001> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#SafetyAlert> .
+<http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#FSCA-001> <http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#resolvesIncident> <http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#INC-001> .
+# 
+# http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#INC-001
+<http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#INC-001> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#INC-001> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#SeriousIncident> .
+<http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#INC-001> <http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#hasInvolvedDevice> <http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#DEV-001> .
+<http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#INC-001> <http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#hasRisk> <http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#RSK-003> .
+# 
+# http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#MAN-001
+<http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#MAN-001> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#MAN-001> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#Manufacturer> .
+<http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#MAN-001> <http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#country> "Ireland" .
+<http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#MAN-001> <http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#manufacturer_id> "MAN-001" .
+<http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#MAN-001> <http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#name> "Medtronic plc" .
+<http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#MAN-001> <http://www.w3.org/2000/01/rdf-schema#seeAlso> "http://dbpedia.org/resource/Medtronic" .
+# 
+# http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#RSK-003
+<http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#RSK-003> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#RSK-003> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#InjuryRisk> .
+<http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#RSK-003> <http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#hasDevice> <http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#DEV-001> .
+<http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#RSK-003> <http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#scope> "All HeartMate 3 LVAD units implanted since 2020" .
+<http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#RSK-003> <http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#status> "Open" .
+# 
+# 
+# 
+# #################################################################
+# #
+# #    General axioms
+# #
+# #################################################################
+# 
+# 
+_:genid4 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AllDisjointClasses> .
+_:genid4 <http://www.w3.org/2002/07/owl#members> _:genid10 .
+_:genid10 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid9 .
+_:genid9 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid8 .
+_:genid8 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid7 .
+_:genid7 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid6 .
+_:genid6 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid5 .
+_:genid5 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+_:genid5 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#RiskClass> .
+_:genid5 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid6 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#Risk> .
+_:genid6 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid7 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#Manufacturer> .
+_:genid7 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid8 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#Incident> .
+_:genid8 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid9 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#FSCA> .
+_:genid9 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid10 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#Device> .
+_:genid10 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+# 
+# 
+# 
+# #################################################################
+# #
+# #    Rules
+# #
+# #################################################################
+# 
+# 
+<urn:swrl:var#c> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#Variable> .
+<urn:swrl:var#i> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#Variable> .
+<urn:swrl:var#d> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#Variable> .
+<urn:swrl:var#m> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#Variable> .
+_:genid11 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#Imp> .
+_:genid11 <http://www.w3.org/2003/11/swrl#body> _:genid18 .
+_:genid18 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid16 .
+_:genid16 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid14 .
+_:genid14 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid12 .
+_:genid12 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+_:genid12 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> _:genid13 .
+_:genid13 <http://www.w3.org/2003/11/swrl#argument2> <urn:swrl:var#m> .
+_:genid13 <http://www.w3.org/2003/11/swrl#argument1> <urn:swrl:var#d> .
+_:genid13 <http://www.w3.org/2003/11/swrl#propertyPredicate> <http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#manufacturedBy> .
+_:genid13 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#IndividualPropertyAtom> .
+_:genid12 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#AtomList> .
+_:genid14 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> _:genid15 .
+_:genid15 <http://www.w3.org/2003/11/swrl#argument2> <urn:swrl:var#d> .
+_:genid15 <http://www.w3.org/2003/11/swrl#argument1> <urn:swrl:var#i> .
+_:genid15 <http://www.w3.org/2003/11/swrl#propertyPredicate> <http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#hasInvolvedDevice> .
+_:genid15 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#IndividualPropertyAtom> .
+_:genid14 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#AtomList> .
+_:genid16 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> _:genid17 .
+_:genid17 <http://www.w3.org/2003/11/swrl#argument2> <urn:swrl:var#i> .
+_:genid17 <http://www.w3.org/2003/11/swrl#argument1> <urn:swrl:var#c> .
+_:genid17 <http://www.w3.org/2003/11/swrl#propertyPredicate> <http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#resolvesIncident> .
+_:genid17 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#IndividualPropertyAtom> .
+_:genid16 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#AtomList> .
+_:genid18 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> _:genid19 .
+_:genid19 <http://www.w3.org/2003/11/swrl#argument1> <urn:swrl:var#c> .
+_:genid19 <http://www.w3.org/2003/11/swrl#classPredicate> <http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#FSCA> .
+_:genid19 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#ClassAtom> .
+_:genid18 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#AtomList> .
+_:genid11 <http://www.w3.org/2003/11/swrl#head> _:genid20 .
+_:genid20 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+_:genid20 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> _:genid21 .
+_:genid21 <http://www.w3.org/2003/11/swrl#argument2> <urn:swrl:var#m> .
+_:genid21 <http://www.w3.org/2003/11/swrl#argument1> <urn:swrl:var#c> .
+_:genid21 <http://www.w3.org/2003/11/swrl#propertyPredicate> <http://www.semanticweb.org/marc/ontologies/2026/3/PAC2#issuedBy> .
+_:genid21 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#IndividualPropertyAtom> .
+_:genid20 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#AtomList> .
+_:genid22 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#Imp> .
+_:genid22 <http://www.w3.org/2003/11/swrl#body> _:genid27 .
+_:genid27 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid25 .
+_:genid25 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid23 .
+_:genid23 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+_:genid23 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> _:genid24 .
+_:genid24 <http://www.w3.org/2003/11/swrl#argument2> <urn:swrl:var#d> .
+_:genid24 <http://www.w3.org/2003/11/swrl#argument1> <urn:swrl:var#i> .
+_:genid24 <http://www.w3.org/2003/11/swrl#propertyPredicate> <http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#hasInvolvedDevice> .
+_:genid24 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#IndividualPropertyAtom> .
+_:genid23 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#AtomList> .
+_:genid25 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> _:genid26 .
+_:genid26 <http://www.w3.org/2003/11/swrl#argument1> <urn:swrl:var#d> .
+_:genid26 <http://www.w3.org/2003/11/swrl#classPredicate> <http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#ImplantableDevice> .
+_:genid26 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#ClassAtom> .
+_:genid25 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#AtomList> .
+_:genid27 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> _:genid28 .
+_:genid28 <http://www.w3.org/2003/11/swrl#argument1> <urn:swrl:var#i> .
+_:genid28 <http://www.w3.org/2003/11/swrl#classPredicate> <http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#Incident> .
+_:genid28 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#ClassAtom> .
+_:genid27 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#AtomList> .
+_:genid22 <http://www.w3.org/2003/11/swrl#head> _:genid29 .
+_:genid29 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+_:genid29 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> _:genid30 .
+_:genid30 <http://www.w3.org/2003/11/swrl#argument1> <urn:swrl:var#i> .
+_:genid30 <http://www.w3.org/2003/11/swrl#classPredicate> <http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#SeriousIncident> .
+_:genid30 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#ClassAtom> .
+_:genid29 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#AtomList> .
+_:genid31 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#Imp> .
+_:genid31 <http://www.w3.org/2003/11/swrl#body> _:genid36 .
+_:genid36 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid34 .
+_:genid34 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid32 .
+_:genid32 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+_:genid32 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> _:genid33 .
+_:genid33 <http://www.w3.org/2003/11/swrl#argument2> <urn:swrl:var#m> .
+_:genid33 <http://www.w3.org/2003/11/swrl#argument1> <urn:swrl:var#d> .
+_:genid33 <http://www.w3.org/2003/11/swrl#propertyPredicate> <http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#manufacturedBy> .
+_:genid33 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#IndividualPropertyAtom> .
+_:genid32 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#AtomList> .
+_:genid34 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> _:genid35 .
+_:genid35 <http://www.w3.org/2003/11/swrl#argument2> <urn:swrl:var#d> .
+_:genid35 <http://www.w3.org/2003/11/swrl#argument1> <urn:swrl:var#i> .
+_:genid35 <http://www.w3.org/2003/11/swrl#propertyPredicate> <http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#hasInvolvedDevice> .
+_:genid35 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#IndividualPropertyAtom> .
+_:genid34 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#AtomList> .
+_:genid36 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> _:genid37 .
+_:genid37 <http://www.w3.org/2003/11/swrl#argument1> <urn:swrl:var#i> .
+_:genid37 <http://www.w3.org/2003/11/swrl#classPredicate> <http://www.semanticweb.org/marc/ontologies/2026/3/untitled-ontology-9#Incident> .
+_:genid37 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#ClassAtom> .
+_:genid36 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#AtomList> .
+_:genid31 <http://www.w3.org/2003/11/swrl#head> _:genid38 .
+_:genid38 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+_:genid38 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> _:genid39 .
+_:genid39 <http://www.w3.org/2003/11/swrl#argument2> <urn:swrl:var#m> .
+_:genid39 <http://www.w3.org/2003/11/swrl#argument1> <urn:swrl:var#i> .
+_:genid39 <http://www.w3.org/2003/11/swrl#propertyPredicate> <http://www.semanticweb.org/marc/ontologies/2026/3/PAC2#affectsManufacturer> .
+_:genid39 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#IndividualPropertyAtom> .
+_:genid38 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#AtomList> .
+# Generated by the OWL API (version 5.1.18) https://github.com/owlcs/owlapi/
